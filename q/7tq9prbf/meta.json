@@ -1,0 +1,54 @@
+{
+  "vizId": "viz-zzh-quad-always-neg",
+  "slug": "7tq9prbf",
+  "subject": "math",
+  "engine": "svg-2d",
+  "title": "含参二次不等式恒负与退化边界",
+  "subtitle": "",
+  "hint": "拖动参数 a 观察抛物线开口翻转与 a=2 直线退化",
+  "origin": "22-23 高一上·云南保山·阶段练习",
+  "topic": "含参二次不等式恒成立与二次项系数为零讨论",
+  "stem": "若不等式 $(a-2)x^{2}+2(a-2)x-4<0$ 对任意实数 $x$ 均成立，则实数 $a$ 的取值范围是（ ）",
+  "options": [
+    {
+      "label": "A",
+      "text": "$-2<a\\le 2$"
+    },
+    {
+      "label": "B",
+      "text": "$-2\\le a\\le 2$"
+    },
+    {
+      "label": "C",
+      "text": "$a\\ge 2$"
+    },
+    {
+      "label": "D",
+      "text": "$a\\le 2$"
+    }
+  ],
+  "steps": [
+    {
+      "title": "首项系数为零的退化情形",
+      "tag": "易漏边界 a=2",
+      "formula": "$a=2 \\Rightarrow f(x)=-4<0$ 对 $\\forall x\\in\\mathbf{R}$ 恒成立",
+      "summary": "先讨论二次项系数 $a-2=0$：图像退化为水平直线 $y=-4$，严格位于 $x$ 轴下方，故 $a=2$ 符合题意。"
+    },
+    {
+      "title": "开口向下且判别式小于零",
+      "tag": "-2 < a < 2",
+      "formula": "$a-2<0$ 且 $\\Delta=4(a-2)(a+2)<0 \\Rightarrow -2<a<2$",
+      "summary": "配方法得 $f(x)=(a-2)(x+1)^2-(a+2)$，顶点 $(-1,-a-2)$ 严格在 $x$ 轴下方时全曲线恒负。"
+    },
+    {
+      "title": "相切临界 a = -2 不可取等",
+      "tag": "排除端点 -2",
+      "formula": "$a=-2 \\Rightarrow f(x)=-4(x+1)^2\\le 0$，在 $x=-1$ 处 $f(-1)=0$",
+      "summary": "当 $a=-2$ 时抛物线与 $x$ 轴相切于 $(-1,0)$，此处不满足严格小于 $0$，故综合得 $-2<a\\le 2$。"
+    }
+  ],
+  "conclusion": "含参二次不等式恒成立须先检验二次项系数为零（$a=2$ 成立），再由开口向下与 $\\Delta<0$ 得 $-2<a<2$，并集为 $-2<a\\le 2$，选项 A 正确。",
+  "answer": "A（$-2<a\\le 2$）",
+  "spoilerHidden": true,
+  "updatedAt": "2026-12-24T07:31:47.333Z"
+}

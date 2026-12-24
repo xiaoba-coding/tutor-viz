@@ -1,0 +1,37 @@
+{
+  "vizId": "viz-wsh-trap-pyramid",
+  "slug": "w9vs3zxm",
+  "subject": "math",
+  "engine": "three-3d",
+  "title": "直角梯形四棱锥线面平行与面面垂直",
+  "subtitle": "",
+  "hint": "拖动滑块平移 BE 至中位线 AF · 切换法向量视图",
+  "origin": "2024高二上·全国·专题练习",
+  "topic": "直角梯形四棱锥建系证明线面平行与面面垂直",
+  "stem": "如图，在四棱锥 $P\\text{-}ABCD$ 中，$PA\\perp$ 底面 $ABCD$，$AD\\perp AB$，$AB\\parallel DC$，$AD=DC=AP=2$，$AB=1$，点 $E$ 为棱 $PC$ 的中点。求证：\n(1) $BE\\parallel$ 平面 $PAD$；\n(2) 平面 $PCD\\perp$ 平面 $PAD$。",
+  "options": [],
+  "steps": [
+    {
+      "title": "以 A 为原点建右手坐标系",
+      "tag": "空间建系",
+      "formula": "$A(0,0,0),\\,B(1,0,0),\\,C(2,2,0),\\,D(0,2,0),\\,P(0,0,2),\\,E(1,1,1)$",
+      "summary": "由 $PA\\perp$ 底面与 $AD\\perp AB$ 得三条棱两两垂直；$E$ 为 $PC$ 中点，故 $\\overrightarrow{BE}=(0,1,1)$。"
+    },
+    {
+      "title": "平移验证 BE 平行平面 PAD",
+      "tag": "证明 (1)",
+      "formula": "$\\vec{n}_1=(1,0,0),\\;\\overrightarrow{BE}\\cdot\\vec{n}_1=0\\;(\\text{且 } BE\\parallel AF)$",
+      "summary": "平面 $PAD$ 即 $yOz$ 平面，法向量 $\\vec{n}_1=(1,0,0)$；拖动滑块可见 $BE$ 沿 $-x$ 方向平移后与平面 $PAD$ 内中位线 $AF$ 重合。"
+    },
+    {
+      "title": "两平面法向量点积为零",
+      "tag": "证明 (2)",
+      "formula": "$\\vec{n}_2=(0,1,1),\\;\\vec{n}_1\\cdot\\vec{n}_2=0 \\Rightarrow \\text{面 }PCD\\perp\\text{面 }PAD$",
+      "summary": "由 $\\overrightarrow{DC}=(2,0,0)$、$\\overrightarrow{PD}=(0,2,-2)$ 求得平面 $PCD$ 法向量 $\\vec{n}_2=(0,1,1)$，与 $\\vec{n}_1$ 垂直，故两平面互相垂直。"
+    }
+  ],
+  "conclusion": "以 $A$ 建系后，平面 $PAD$ 法向量 $\\vec{n}_1=(1,0,0)$ 既垂直于 $\\overrightarrow{BE}=(0,1,1)$，又垂直于平面 $PCD$ 的法向量 $\\vec{n}_2=(0,1,1)$，两问同步得证。",
+  "answer": "(1) 证明略（$\\overrightarrow{BE}\\cdot\\vec{n}_1=0$ 且 $BE\\not\\subset$ 平面 $PAD$）；(2) 证明略（$\\vec{n}_1\\cdot\\vec{n}_2=0$）。",
+  "spoilerHidden": true,
+  "updatedAt": "2026-12-24T07:31:30.581Z"
+}

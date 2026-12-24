@@ -1,0 +1,54 @@
+{
+  "vizId": "viz-ljrx-seq-discrete-mono",
+  "slug": "sujs3xxh",
+  "subject": "math",
+  "engine": "svg-2d",
+  "title": "二次型数列递增：离散点与连续抛物线差异",
+  "subtitle": "",
+  "hint": "拖动参数 k 观察对称轴穿过 x=1 至 x=1.5 区间时的递增判定",
+  "origin": "江西南昌江西师大附中2025高二月考",
+  "topic": "数列单调性与参数范围",
+  "stem": "已知数列 $\\{a_{n}\\}$ 的通项公式为 $a_{n}=n^{2}+kn$，若 $\\{a_{n}\\}$ 是递增数列，则实数 $k$ 的取值范围为（ ）",
+  "options": [
+    {
+      "label": "A",
+      "text": "$(- \\infty, -2]$"
+    },
+    {
+      "label": "B",
+      "text": "$[-2, +\\infty)$"
+    },
+    {
+      "label": "C",
+      "text": "$(-3, +\\infty)$"
+    },
+    {
+      "label": "D",
+      "text": "$(- \\infty, -3)$"
+    }
+  ],
+  "steps": [
+    {
+      "title": "易错思路：套连续函数单调区间",
+      "tag": "误区 k ≥ -2",
+      "formula": "对称轴 $x=-\\dfrac{k}{2}\\le 1 \\Rightarrow k\\ge -2$（仅充分不必要）",
+      "summary": "若直接要求连续抛物线 $y=x^2+kx$ 在 $[1,+\\infty)$ 递增，仅得 $k\\ge -2$，遗漏了对称轴位于 $(1,1.5)$ 时的合法解。"
+    },
+    {
+      "title": "离散性优势：曲线先降而数列仍增",
+      "tag": "反例 k = -2.5",
+      "formula": "$k=-2.5 \\Rightarrow$ 轴 $x=1.25$，$a_1=-1.5<a_2=-1<a_3=1.5$",
+      "summary": "数列自变量仅取正整数；尽管抛物线在 $(1,1.25)$ 下行，但只要 $n=1$ 比 $n=2$ 更靠近对称轴，即有 $a_1<a_2$。"
+    },
+    {
+      "title": "锁定临界中点线 x = 1.5 得 k > -3",
+      "tag": "充要条件 C",
+      "formula": "$a_{n+1}-a_n=2n+1+k>0\\,(\\forall n\\ge 1)\\Leftrightarrow k>-3$",
+      "summary": "当 $k=-3$ 时对称轴恰过 $x=1.5$，导致 $a_1=a_2=-2$ 无法严格递增；故充要条件为 $-\\frac{k}{2}<1.5$，即 $k>-3$（选 C）。"
+    }
+  ],
+  "conclusion": "由数列递增定义 $a_{n+1}>a_n\\,(\\forall n\\in\\mathbf{N}^*)$ 得 $k>-(2n+1)_{\\max}=-3$，等价于对称轴 $-\\frac{k}{2}<\\frac{1+2}{2}=1.5$，选 C。",
+  "answer": "C（$(-3,+\\infty)$）",
+  "spoilerHidden": true,
+  "updatedAt": "2026-12-24T07:36:16.817Z"
+}

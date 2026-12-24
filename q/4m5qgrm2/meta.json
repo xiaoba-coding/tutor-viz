@@ -1,0 +1,54 @@
+{
+  "vizId": "viz-dl-unitcircle-sum",
+  "slug": "4m5qgrm2",
+  "subject": "math",
+  "engine": "svg-2d",
+  "title": "单位圆上半圆与直线 x+y=1/5 交点",
+  "subtitle": "",
+  "hint": "拖动角 θ 沿上半单位圆旋转至交点 P(-3/5, 4/5)",
+  "origin": "甘肃部分学校2025高一期末联考",
+  "topic": "同角三角函数基本关系",
+  "stem": "已知 $\\theta\\in(0,\\pi)$，$\\sin\\theta+\\cos\\theta=\\dfrac{1}{5}$，则下列结论正确的是（　　）",
+  "options": [
+    {
+      "label": "A",
+      "text": "$\\sin\\theta\\cos\\theta=-\\dfrac{12}{25}$"
+    },
+    {
+      "label": "B",
+      "text": "$\\theta\\in\\left(\\dfrac{\\pi}{2},\\pi\\right)$"
+    },
+    {
+      "label": "C",
+      "text": "$\\sin\\theta-\\cos\\theta=-\\dfrac{7}{5}$"
+    },
+    {
+      "label": "D",
+      "text": "$\\tan\\theta=-\\dfrac{4}{3}$"
+    }
+  ],
+  "steps": [
+    {
+      "title": "齐次平方求积并定象限",
+      "tag": "判断 A、B",
+      "formula": "$(\\sin\\theta+\\cos\\theta)^2=1+2\\sin\\theta\\cos\\theta=\\dfrac{1}{25}\\Rightarrow\\sin\\theta\\cos\\theta=-\\dfrac{12}{25}<0$",
+      "summary": "因 $\\theta\\in(0,\\pi)$ 时 $\\sin\\theta>0$，由积为负知 $\\cos\\theta<0$，故终边必落于第二象限，$\\theta\\in(\\frac{\\pi}{2},\\pi)$。"
+    },
+    {
+      "title": "单位圆与直线锁定唯一交点",
+      "tag": "(-3/5, 4/5)",
+      "formula": "$x^2+y^2=1\\,(y>0)$ 与 $x+y=\\dfrac{1}{5}$ 唯一交于 $(-\\dfrac{3}{5},\\dfrac{4}{5})$",
+      "summary": "下半圆交点 $(\\frac{4}{5},-\\frac{3}{5})$ 不在 $(0,\\pi)$ 内应舍去；唯一交点直接给出 $\\cos\\theta=-\\frac{3}{5}$、$\\sin\\theta=\\frac{4}{5}$。"
+    },
+    {
+      "title": "逐项核验和差与正切值",
+      "tag": "验证 C、D",
+      "formula": "$\\sin\\theta-\\cos\\theta=\\dfrac{4}{5}-(-\\dfrac{3}{5})=\\dfrac{7}{5}>0,\\;\\tan\\theta=\\dfrac{4/5}{-3/5}=-\\dfrac{4}{3}$",
+      "summary": "第二象限满足 $\\sin\\theta>0>\\cos\\theta$，故 $\\sin\\theta-\\cos\\theta=+\\frac{7}{5}$（C 错误），$\\tan\\theta=-\\frac{4}{3}$（D 正确）。"
+    }
+  ],
+  "conclusion": "结合单位圆上半弧与直线 $x+y=\\frac{1}{5}$ 的唯一交点 $(-\\frac{3}{5},\\frac{4}{5})$，可得 $\\sin\\theta\\cos\\theta=-\\frac{12}{25}$、$\\theta\\in(\\frac{\\pi}{2},\\pi)$、$\\tan\\theta=-\\frac{4}{3}$，选 ABD。",
+  "answer": "ABD",
+  "spoilerHidden": true,
+  "updatedAt": "2026-12-24T07:34:34.486Z"
+}

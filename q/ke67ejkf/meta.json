@@ -1,0 +1,54 @@
+{
+  "vizId": "viz-dl-trig-shift-trap",
+  "slug": "ke67ejkf",
+  "subject": "math",
+  "engine": "svg-2d",
+  "title": "正弦型函数提取 ω 水平平移对照",
+  "subtitle": "",
+  "hint": "拖动平移量滑块对比左移 π/12 与误移 π/6 的位置差",
+  "origin": "23-24 高一下·山东济宁·期中",
+  "topic": "正弦型函数左右平移变换（提取 ω 口诀）",
+  "stem": "为了得到函数 $y=2\\sin\\left(2x+\\dfrac{\\pi}{6}\\right)$ 的图像，只需把函数 $y=2\\sin 2x$ 的图像上所有的点（ ）",
+  "options": [
+    {
+      "label": "A",
+      "text": "向左平行移动 $\\dfrac{\\pi}{6}$ 个单位长度"
+    },
+    {
+      "label": "B",
+      "text": "向右平行移动 $\\dfrac{\\pi}{6}$ 个单位长度"
+    },
+    {
+      "label": "C",
+      "text": "向左平行移动 $\\dfrac{\\pi}{12}$ 个单位长度"
+    },
+    {
+      "label": "D",
+      "text": "向右平行移动 $\\dfrac{\\pi}{12}$ 个单位长度"
+    }
+  ],
+  "steps": [
+    {
+      "title": "提取系数 ω=2 改写目标式",
+      "tag": "提取 ω",
+      "formula": "$y=2\\sin\\left(2x+\\dfrac{\\pi}{6}\\right)=2\\sin\\left[2\\left(x+\\dfrac{\\pi}{12}\\right)\\right]$",
+      "summary": "水平平移仅作用于自变量 $x$ 本身，先将 $2x+\\frac{\\pi}{6}$ 提出公因子 $2$，确定原图零点 $(0,0)$ 应移至 $(-\\frac{\\pi}{12},0)$。"
+    },
+    {
+      "title": "辨析常见误区：左移 π/6",
+      "tag": "反例排除 A",
+      "formula": "$x\\to x+\\dfrac{\\pi}{6} \\Rightarrow y=2\\sin\\left[2\\left(x+\\dfrac{\\pi}{6}\\right)\\right]=2\\sin\\left(2x+\\dfrac{\\pi}{3}\\right)$",
+      "summary": "若直接按相位常数 $\\frac{\\pi}{6}$ 左移，受因子 $2$ 放大后相位变为 $\\frac{\\pi}{3}$，红色虚线明显向左越过蓝色目标曲线。"
+    },
+    {
+      "title": "左移 π/12 与目标图像完全重合",
+      "tag": "正确结论 C",
+      "formula": "$x\\to x+\\dfrac{\\pi}{12} \\Rightarrow y=2\\sin\\left(2x+\\dfrac{\\pi}{6}\\right)$",
+      "summary": "将原图向左平移 $\\frac{\\pi}{12}$ 个单位长度，特征零点恰落于 $(-\\frac{\\pi}{12},0)$，两曲线处处重合，选 C。"
+    }
+  ],
+  "conclusion": "遵循“左加右减只改 $x$”原则，提取 $\\omega=2$ 后得 $2(x+\\frac{\\pi}{12})$，故须向左平移 $\\frac{\\pi}{12}$ 个单位长度，选项 C 正确。",
+  "answer": "C（向左平行移动 $\\dfrac{\\pi}{12}$ 个单位长度）",
+  "spoilerHidden": true,
+  "updatedAt": "2026-12-24T07:34:40.684Z"
+}

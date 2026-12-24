@@ -1,0 +1,37 @@
+{
+  "vizId": "viz-dl-circumcircle-perim",
+  "slug": "rkwezqa3",
+  "subject": "math",
+  "engine": "svg-2d",
+  "title": "定弦定角外接圆与周长最大值",
+  "subtitle": "",
+  "hint": "沿优弧拖动顶点 A 观察 b+c 随对称性变化的极值时刻",
+  "origin": "江西宜春2025高一期中",
+  "topic": "正余弦定理联动基本不等式求三角形周长最大值",
+  "stem": "已知在 $\\triangle ABC$ 中，内角 $A,B,C$ 所对的边分别是 $a,b,c$，$a=4\\sqrt{2}$，$\\tan A=2\\sqrt{2}$。\n(1) 求 $\\triangle ABC$ 的外接圆半径；\n(2) 求 $\\triangle ABC$ 周长的最大值。",
+  "options": [],
+  "steps": [
+    {
+      "title": "同角转化与正弦定理定半径",
+      "tag": "求解 (1)",
+      "formula": "$\\tan A=2\\sqrt{2}\\Rightarrow\\sin A=\\dfrac{2\\sqrt{2}}{3},\\;\\cos A=\\dfrac{1}{3},\\;R=\\dfrac{a}{2\\sin A}=3$",
+      "summary": "弦 $BC=4\\sqrt{2}$ 与所对圆周角 $\\angle A$ 均固定，故顶点 $A$ 的轨迹为半径 $R=3$ 的定圆优弧。"
+    },
+    {
+      "title": "余弦定理联动均值不等式",
+      "tag": "构建不等式",
+      "formula": "$32=b^2+c^2-\\dfrac{2}{3}bc=(b+c)^2-\\dfrac{8}{3}bc\\ge (b+c)^2-\\dfrac{2}{3}(b+c)^2$",
+      "summary": "拖动顶点 $A$ 偏离中垂线时 $b\\neq c$，周长随之减小；由 $bc\\le\\left(\\frac{b+c}{2}\\right)^2$ 可建立 $(b+c)^2\\le 96$。"
+    },
+    {
+      "title": "等腰顶点锁定周长最大值",
+      "tag": "求解 (2)",
+      "formula": "$b=c=2\\sqrt{6}\\Rightarrow (b+c)_{\\max}=4\\sqrt{6},\\;L_{\\max}=4\\sqrt{2}+4\\sqrt{6}$",
+      "summary": "当 $A$ 滑至优弧正中点 $(0,3)$ 时 $\\triangle ABC$ 为等腰三角形，$b=c=2\\sqrt{6}$ 取等，周长达到最大值 $4\\sqrt{2}+4\\sqrt{6}$。"
+    }
+  ],
+  "conclusion": "(1) 由 $\\sin A=\\frac{2\\sqrt{2}}{3}$ 与正弦定理得 $R=3$；(2) 由余弦定理与基本不等式得 $(b+c)\\le 4\\sqrt{6}$，当 $b=c=2\\sqrt{6}$ 时周长最大为 $4\\sqrt{2}+4\\sqrt{6}$。",
+  "answer": "(1) $R=3$；(2) $4\\sqrt{2}+4\\sqrt{6}$。",
+  "spoilerHidden": true,
+  "updatedAt": "2026-12-24T07:34:53.721Z"
+}

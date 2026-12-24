@@ -1,0 +1,54 @@
+{
+  "vizId": "viz-dl-trig-aux-angle",
+  "slug": "8vu49fzn",
+  "subject": "math",
+  "engine": "svg-2d",
+  "title": "降幂与辅助角合一求正弦型最大值",
+  "subtitle": "",
+  "hint": "拖动自变量 x 观察相对中线 y=1/2 的振幅与波峰",
+  "origin": "23-24 高一下·江苏连云港·阶段练习",
+  "topic": "三角恒等变换求最值",
+  "stem": "函数 $y=\\sin\\dfrac{x}{2}\\left(\\sin\\dfrac{x}{2}-\\cos\\dfrac{x}{2}\\right)$ 的最大值是（　　）",
+  "options": [
+    {
+      "label": "A",
+      "text": "$1+\\dfrac{\\sqrt{2}}{2}$"
+    },
+    {
+      "label": "B",
+      "text": "$1-\\dfrac{\\sqrt{2}}{2}$"
+    },
+    {
+      "label": "C",
+      "text": "$\\dfrac{1+\\sqrt{2}}{2}$"
+    },
+    {
+      "label": "D",
+      "text": "$1$"
+    }
+  ],
+  "steps": [
+    {
+      "title": "降幂扩角统一为单倍角",
+      "tag": "降幂公式",
+      "formula": "$y=\\sin^2\\dfrac{x}{2}-\\sin\\dfrac{x}{2}\\cos\\dfrac{x}{2}=\\dfrac{1-\\cos x}{2}-\\dfrac{1}{2}\\sin x$",
+      "summary": "展开括号后分别利用半角降幂与二倍角正弦公式，将二次项与乘积项同步降为一次单角 $x$。"
+    },
+    {
+      "title": "辅助角合一显露中线与振幅",
+      "tag": "一角一名",
+      "formula": "$y=\\dfrac{1}{2}-\\dfrac{1}{2}(\\sin x+\\cos x)=\\dfrac{1}{2}-\\dfrac{\\sqrt{2}}{2}\\sin\\left(x+\\dfrac{\\pi}{4}\\right)$",
+      "summary": "图像以水平直线 $y=\\frac{1}{2}$ 为平衡中线，上下振幅均为 $\\frac{\\sqrt{2}}{2}$，对称波动。"
+    },
+    {
+      "title": "正弦取 -1 锁定波峰最大值",
+      "tag": "最大值 (1+√2)/2",
+      "formula": "$\\sin\\left(x+\\dfrac{\\pi}{4}\\right)=-1\\;(x=\\dfrac{5\\pi}{4}) \\Rightarrow y_{\\max}=\\dfrac{1+\\sqrt{2}}{2}$",
+      "summary": "因正弦项前带负号，需在 $\\sin(x+\\frac{\\pi}{4})=-1$ 处冲顶，此时中线 $\\frac{1}{2}$ 叠加振幅 $+\\frac{\\sqrt{2}}{2}$ 得 $\\frac{1+\\sqrt{2}}{2}$。"
+    }
+  ],
+  "conclusion": "降幂配辅助角化为 $y=\\frac{1}{2}-\\frac{\\sqrt{2}}{2}\\sin(x+\\frac{\\pi}{4})$，当正弦取 $-1$ 时取得最大值 $\\frac{1+\\sqrt{2}}{2}$，选 C。",
+  "answer": "C（$\\dfrac{1+\\sqrt{2}}{2}$）",
+  "spoilerHidden": true,
+  "updatedAt": "2026-12-24T07:34:37.635Z"
+}

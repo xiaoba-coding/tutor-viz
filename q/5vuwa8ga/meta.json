@@ -1,0 +1,54 @@
+{
+  "vizId": "viz-dl-trig-ray-def",
+  "slug": "5vuwa8ga",
+  "subject": "math",
+  "engine": "svg-2d",
+  "title": "三角函数终边定义与符号验根",
+  "subtitle": "",
+  "hint": "拖动点 P(m, 2) 沿水平线 y=2 滑动观察 cosα 符号变化",
+  "origin": "2023·福建福州·模拟预测",
+  "topic": "三角函数的概念",
+  "stem": "已知角 $\\alpha$ 的顶点在坐标原点，始边与 $x$ 轴非负半轴重合，$\\cos\\alpha=\\dfrac{\\sqrt{5}}{5}$，$P(m,2)$ 为其终边上一点，则 $m=$（　　）",
+  "options": [
+    {
+      "label": "A",
+      "text": "$-4$"
+    },
+    {
+      "label": "B",
+      "text": "$4$"
+    },
+    {
+      "label": "C",
+      "text": "$-1$"
+    },
+    {
+      "label": "D",
+      "text": "$1$"
+    }
+  ],
+  "steps": [
+    {
+      "title": "由终边定义建立方程",
+      "tag": "定义列式",
+      "formula": "$r=|OP|=\\sqrt{m^2+4},\\;\\cos\\alpha=\\dfrac{m}{\\sqrt{m^2+4}}=\\dfrac{\\sqrt{5}}{5}$",
+      "summary": "点 $P(m,2)$ 落在水平直线 $y=2$ 上，终边到原点距离 $r=\\sqrt{m^2+4}$，余弦值为横坐标与半径之比。"
+    },
+    {
+      "title": "平方求根与符号排错",
+      "tag": "舍去 m = -1",
+      "formula": "$\\dfrac{m^2}{m^2+4}=\\dfrac{1}{5}\\Rightarrow m^2=1\\Rightarrow m=\\pm 1$",
+      "summary": "当 $m=-1$ 时点 $P(-1,2)$ 位于第二象限，此时 $\\cos\\alpha=-\\frac{\\sqrt{5}}{5}<0$，与已知正值矛盾，必须舍去。"
+    },
+    {
+      "title": "锁定第一象限唯一解",
+      "tag": "m = 1",
+      "formula": "$\\cos\\alpha=\\dfrac{\\sqrt{5}}{5}>0 \\Rightarrow m>0 \\Rightarrow m=1$",
+      "summary": "当 $m=1$ 时 $P(1,2)$ 位于第一象限，$r=\\sqrt{5}$ 且 $\\cos\\alpha=\\frac{1}{\\sqrt{5}}=\\frac{\\sqrt{5}}{5}$，选 D。"
+    }
+  ],
+  "conclusion": "三角函数定义题平方去根号后务必结合符号象限验根：由 $\\cos\\alpha>0$ 知 $m>0$，排除增根 $m=-1$，得唯一解 $m=1$（D）。",
+  "answer": "D（$1$）",
+  "spoilerHidden": true,
+  "updatedAt": "2026-12-24T07:34:31.323Z"
+}

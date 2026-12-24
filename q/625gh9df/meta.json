@@ -1,0 +1,54 @@
+{
+  "vizId": "viz-dl-trig-3step-trans",
+  "slug": "625gh9df",
+  "subject": "math",
+  "engine": "svg-2d",
+  "title": "正弦曲线“平移 → 横伸 → 纵伸”三步演变",
+  "subtitle": "",
+  "hint": "拖动进度条连续观察零点与波峰的三阶段位移轨迹",
+  "origin": "天津河北区 2025 高一期末联考",
+  "topic": "“先平移、后横伸缩、再纵伸缩”分步书写变换",
+  "stem": "将函数 $f(x)=\\sin x$（$x\\in\\mathbf{R}$）的图像上所有的点向左平移 $\\dfrac{\\pi}{3}$ 个单位长度，再将图像上所有点的横坐标伸长到原来的 $2$ 倍（纵坐标不变），然后将图像上所有点的纵坐标伸长到原来的 $2$ 倍（横坐标不变），则所得图像对应的函数解析式为（ ）",
+  "options": [
+    {
+      "label": "A",
+      "text": "$y=2\\sin\\left(2x+\\dfrac{\\pi}{3}\\right)$，$x\\in\\mathbf{R}$"
+    },
+    {
+      "label": "B",
+      "text": "$y=2\\sin\\left(\\dfrac{x}{2}+\\dfrac{\\pi}{3}\\right)$，$x\\in\\mathbf{R}$"
+    },
+    {
+      "label": "C",
+      "text": "$y=2\\sin\\left(\\dfrac{x}{2}+\\dfrac{\\pi}{6}\\right)$，$x\\in\\mathbf{R}$"
+    },
+    {
+      "label": "D",
+      "text": "$y=\\dfrac{1}{2}\\sin\\left(2x+\\dfrac{2\\pi}{3}\\right)$，$x\\in\\mathbf{R}$"
+    }
+  ],
+  "steps": [
+    {
+      "title": "第一步：向左平移 π/3",
+      "tag": "x → x + π/3",
+      "formula": "$y=\\sin x \\xrightarrow{\\text{左移 }\\frac{\\pi}{3}} y=\\sin\\left(x+\\dfrac{\\pi}{3}\\right)$",
+      "summary": "图像整体左移 $\\frac{\\pi}{3}$，原零点 $(0,0)$ 移至 $(-\\frac{\\pi}{3},0)$，第一波峰移至 $(\\frac{\\pi}{6},1)$。"
+    },
+    {
+      "title": "第二步：横坐标伸长到 2 倍",
+      "tag": "仅替 x → x/2",
+      "formula": "$y=\\sin\\left(x+\\dfrac{\\pi}{3}\\right) \\xrightarrow{\\text{横伸 }2\\text{ 倍}} y=\\sin\\left(\\dfrac{x}{2}+\\dfrac{\\pi}{3}\\right)$",
+      "summary": "横坐标加倍仅将 $x$ 替换为 $\\frac{x}{2}$，常数项 $\\frac{\\pi}{3}$ 保持不变；零点横坐标加倍至 $(-\\frac{2\\pi}{3},0)$，周期变为 $4\\pi$。"
+    },
+    {
+      "title": "第三步：纵坐标伸长到 2 倍",
+      "tag": "y → 2y",
+      "formula": "$y=\\sin\\left(\\dfrac{x}{2}+\\dfrac{\\pi}{3}\\right) \\xrightarrow{\\text{纵伸 }2\\text{ 倍}} y=2\\sin\\left(\\dfrac{x}{2}+\\dfrac{\\pi}{3}\\right)$",
+      "summary": "所有点横坐标不变、纵坐标翻倍，波峰由 $(\\frac{\\pi}{3},1)$ 升至 $(\\frac{\\pi}{3},2)$，得到最终解析式，选 B。"
+    }
+  ],
+  "conclusion": "先平移后伸缩时，第二步横伸缩只把自变量 $x$ 替换为 $\\frac{x}{2}$ 而相位 $\\frac{\\pi}{3}$ 不变，最终得 $y=2\\sin(\\frac{x}{2}+\\frac{\\pi}{3})$，选 B。",
+  "answer": "B（$y=2\\sin\\left(\\dfrac{x}{2}+\\dfrac{\\pi}{3}\\right)$，$x\\in\\mathbf{R}$）",
+  "spoilerHidden": true,
+  "updatedAt": "2026-12-24T07:34:43.664Z"
+}

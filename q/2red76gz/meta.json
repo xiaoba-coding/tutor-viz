@@ -1,0 +1,54 @@
+{
+  "vizId": "viz-zzh-set-empty-trap",
+  "slug": "2red76gz",
+  "subject": "math",
+  "engine": "svg-2d",
+  "title": "集合包含关系与含参空集分类数轴",
+  "subtitle": "",
+  "hint": "拖动参数 a 观察区间 B 滑动与端点倒置致空集",
+  "origin": "重庆万州三中等校2025高一期中联考",
+  "topic": "集合运算等价转化与含参空集分类讨论",
+  "stem": "已知集合 $A=\\{x\\mid x>5\\}$，$B=\\{x\\mid 5a-1<x<a+11\\}$，且 $A\\cup B=A$，则实数 $a$ 的取值范围为（ ）",
+  "options": [
+    {
+      "label": "A",
+      "text": "$\\{a\\mid a\\le -6\\}$"
+    },
+    {
+      "label": "B",
+      "text": "$\\left\\{a\\mid a\\ge \\dfrac{6}{5}\\right\\}$"
+    },
+    {
+      "label": "C",
+      "text": "$\\left\\{a\\mid \\dfrac{6}{5}\\le a<3\\right\\}$"
+    },
+    {
+      "label": "D",
+      "text": "$\\{a\\mid a\\ge 3\\}$"
+    }
+  ],
+  "steps": [
+    {
+      "title": "等价转化与越界反例",
+      "tag": "B ⊆ A",
+      "formula": "$A\\cup B=A \\Leftrightarrow B\\subseteq A$",
+      "summary": "当 $a=0.8$ 时，$B=(3,11.8)$ 左端超出 $x=5$，红影区间不属于 $A$，故不满足 $B\\subseteq A$。"
+    },
+    {
+      "title": "非空包含左端点临界",
+      "tag": "6/5 ≤ a < 3",
+      "formula": "$\\begin{cases}5a-1<a+11\\\\5a-1\\ge 5\\end{cases}\\Rightarrow \\dfrac{6}{5}\\le a<3$",
+      "summary": "当 $a=\\frac{6}{5}$ 时，$B=(5,12.2)$ 与 $A=(5,+\\infty)$ 均为空心左端点，$5\\notin B$ 仍满足 $B\\subseteq A$。"
+    },
+    {
+      "title": "端点倒置得空集自动成立",
+      "tag": "补全 a ≥ 3",
+      "formula": "$5a-1\\ge a+11 \\Rightarrow a\\ge 3$ 时 $B=\\varnothing\\subseteq A$",
+      "summary": "当 $a\\ge 3$ 时左端点大于等于右端点，集合 $B$ 成为空集并天然包含于 $A$，合并得 $a\\ge\\frac{6}{5}$。"
+    }
+  ],
+  "conclusion": "含参集合满足 $B\\subseteq A$ 时须优先讨论 $B=\\varnothing$（$a\\ge 3$），再与非空情形 $\\frac{6}{5}\\le a<3$ 取并集得 $a\\ge\\frac{6}{5}$，选项 B 正确。",
+  "answer": "B（$\\left\\{a\\mid a\\ge \\dfrac{6}{5}\\right\\}$）",
+  "spoilerHidden": true,
+  "updatedAt": "2026-12-24T07:31:42.663Z"
+}

@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="format-detection" content="telephone=no" />
+  <title>正弦曲线“平移 → 横伸 → 纵伸”三步演变 · 格物动态图解</title>
+  <meta name="description" content="拖动进度条连续观察零点与波峰的三阶段位移轨迹" />
+  <link rel="stylesheet" href="../../assets/katex.min.css" />
+  <link rel="stylesheet" href="../../assets/player.css" />
+</head>
+<body>
+  <div id="viz-root" class="viz-app">
+    <div class="viz-boot-loading">正在加载交互图解…</div>
+  </div>
+  <script type="module">
+    import { bootVizPlayer } from '../../assets/player.js';
+    bootVizPlayer({
+      rootEl: document.getElementById('viz-root'),
+      metaUrl: './meta.json',
+      sceneUrl: './scene.js',
+      threeBundleUrl: '../../assets/three-bundle.js',
+    });
+  </script>
+</body>
+</html>

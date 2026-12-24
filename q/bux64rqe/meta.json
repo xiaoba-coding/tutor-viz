@@ -1,0 +1,54 @@
+{
+  "vizId": "viz-wsh-plane-normal",
+  "slug": "bux64rqe",
+  "subject": "math",
+  "engine": "three-3d",
+  "title": "平面 ABC 法向量正交检验",
+  "subtitle": "",
+  "hint": "单指旋转三维视图 · 滑块切换 A–D 候选向量",
+  "origin": "23-24 高二上·湖北孝感·期末",
+  "topic": "由平面内三点求平面法向量的规范步骤",
+  "stem": "已知点 $A(1,0,0)$，$B(0,2,0)$，$C(0,0,3)$，则下列向量可作为平面 $ABC$ 的一个法向量的是（ ）",
+  "options": [
+    {
+      "label": "A",
+      "text": "$(1,2,3)$"
+    },
+    {
+      "label": "B",
+      "text": "$(3,2,1)$"
+    },
+    {
+      "label": "C",
+      "text": "$(2,3,6)$"
+    },
+    {
+      "label": "D",
+      "text": "$(6,3,2)$"
+    }
+  ],
+  "steps": [
+    {
+      "title": "确定面内两不共线向量",
+      "tag": "建向量基",
+      "formula": "$\\overrightarrow{AB}=(-1,2,0),\\;\\overrightarrow{AC}=(-1,0,3)$",
+      "summary": "在平面 $ABC$ 内取共起点向量 $\\overrightarrow{AB}$ 与 $\\overrightarrow{AC}$；选项 A $(1,2,3)$ 与两者点积均不为零，倾斜穿面。"
+    },
+    {
+      "title": "逐项检验垂直条件",
+      "tag": "排除干扰项",
+      "formula": "$\\vec{n}\\cdot\\overrightarrow{AB}=0$ 且 $\\vec{n}\\cdot\\overrightarrow{AC}=0$",
+      "summary": "干扰项 C $(2,3,6)$ 虽含相同数字，但 $\\vec{n}\\cdot\\overrightarrow{AB}=4\\neq 0$，可见其与平面明显斜交。"
+    },
+    {
+      "title": "锁定法向量 (6, 3, 2)",
+      "tag": "垂直判定",
+      "formula": "$(6,3,2)\\cdot(-1,2,0)=0,\\;(6,3,2)\\cdot(-1,0,3)=0$",
+      "summary": "设 $\\vec{n}=(x,y,z)$ 得 $x=2y=3z$，令 $z=2$ 得 $\\vec{n}=(6,3,2)$，与平面 $ABC$ 严格垂直。"
+    }
+  ],
+  "conclusion": "设法向量 $\\vec{n}=(x,y,z)$，由 $\\vec{n}\\cdot\\overrightarrow{AB}=-x+2y=0$ 与 $\\vec{n}\\cdot\\overrightarrow{AC}=-x+3z=0$ 得 $x:y:z=6:3:2$，故选项 D 正确。",
+  "answer": "D（$(6,3,2)$）",
+  "spoilerHidden": true,
+  "updatedAt": "2026-12-24T07:31:27.226Z"
+}

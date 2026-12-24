@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="format-detection" content="telephone=no" />
+  <title>三门抽奖概率树与贝叶斯后验归一化 · 格物动态图解</title>
+  <meta name="description" content="拖动下方条件聚焦滑块，体验样本空间收缩与后验重分配" />
+  <link rel="stylesheet" href="../../assets/katex.min.css" />
+  <link rel="stylesheet" href="../../assets/player.css" />
+</head>
+<body>
+  <div id="viz-root" class="viz-app">
+    <div class="viz-boot-loading">正在加载交互图解…</div>
+  </div>
+  <script type="module">
+    import { bootVizPlayer } from '../../assets/player.js';
+    bootVizPlayer({
+      rootEl: document.getElementById('viz-root'),
+      metaUrl: './meta.json',
+      sceneUrl: './scene.js',
+      threeBundleUrl: '../../assets/three-bundle.js',
+    });
+  </script>
+</body>
+</html>

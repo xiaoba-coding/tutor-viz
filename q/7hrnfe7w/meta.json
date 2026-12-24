@@ -1,0 +1,54 @@
+{
+  "vizId": "viz-dl-ssa-two-solutions",
+  "slug": "7hrnfe7w",
+  "subject": "math",
+  "engine": "svg-2d",
+  "title": "正弦定理“两边一对角”圆弧判两解",
+  "subtitle": "",
+  "hint": "拖动圆规半径 b 观察以 C 为圆心的圆弧与射线 BA 的交点数",
+  "origin": "23-24 高一下·湖北武汉·期中",
+  "topic": "正弦定理“两边一对角”与大边对大角两解判定",
+  "stem": "在 $\\triangle ABC$ 中，$a=2$，$b=\\sqrt{2}$，$B=\\dfrac{\\pi}{6}$，则 $A=$（ ）",
+  "options": [
+    {
+      "label": "A",
+      "text": "$\\dfrac{\\pi}{4}$ 或 $\\dfrac{3\\pi}{4}$"
+    },
+    {
+      "label": "B",
+      "text": "$\\dfrac{\\pi}{6}$"
+    },
+    {
+      "label": "C",
+      "text": "$\\dfrac{\\pi}{6}$ 或 $\\dfrac{5\\pi}{6}$"
+    },
+    {
+      "label": "D",
+      "text": "$\\dfrac{\\pi}{12}$ 或 $\\dfrac{11\\pi}{12}$"
+    }
+  ],
+  "steps": [
+    {
+      "title": "定垂高 h = a sinB = 1",
+      "tag": "相切边界",
+      "formula": "$h=a\\sin B=2\\sin\\dfrac{\\pi}{6}=1$",
+      "summary": "固定 $\\angle B=30^\\circ$ 与邻边 $BC=2$，点 $C$ 到射线 $BA$ 的垂距 $h=1$；当 $b=1$ 时圆弧恰与射线相切于 $H$，仅有一直角解。"
+    },
+    {
+      "title": "h < b < a 截出锐角与钝角两解",
+      "tag": "本题 b = √2",
+      "formula": "$1<\\sqrt{2}<2,\\;\\sin A=\\dfrac{a\\sin B}{b}=\\dfrac{\\sqrt{2}}{2}\\Rightarrow A=\\dfrac{\\pi}{4}$ 或 $\\dfrac{3\\pi}{4}$",
+      "summary": "当 $b=\\sqrt{2}\\in(1,2)$ 时，圆弧与射线 $BA$ 相交于 $A_1,A_2$ 两点，均位于点 $B$ 右侧，对应 $A=45^\\circ$ 与 $135^\\circ$ 两合法三角形。"
+    },
+    {
+      "title": "对照：b ≥ a 时左侧交点越界舍去",
+      "tag": "大边对大角验证",
+      "formula": "$b\\ge a=2$ 时仅右侧交点落于射线 $BA$ 上，唯一解",
+      "summary": "当半径增大至超过 $a=2$，左交点越过顶点 $B$ 落到反向延长线上，故只有满足 $a>b>a\\sin B$ 时才存在两解。"
+    }
+  ],
+  "conclusion": "由正弦定理得 $\\sin A=\\frac{\\sqrt{2}}{2}$，结合 $a=2>b=\\sqrt{2}>a\\sin B=1$ 知锐角 $\\frac{\\pi}{4}$ 与钝角 $\\frac{3\\pi}{4}$ 均有效，选 A。",
+  "answer": "A（$\\dfrac{\\pi}{4}$ 或 $\\dfrac{3\\pi}{4}$）",
+  "spoilerHidden": true,
+  "updatedAt": "2026-12-24T07:34:50.563Z"
+}

@@ -1,0 +1,37 @@
+{
+  "vizId": "viz-wsh-prism-skew",
+  "slug": "dbjcfcq5",
+  "subject": "math",
+  "engine": "three-3d",
+  "title": "直三棱柱线面垂直与异面直线夹角",
+  "subtitle": "",
+  "hint": "拖动滑块将 B₁D 平移至底面 BM 共点观察 60° 夹角",
+  "origin": "上海浦东2025高二期中",
+  "topic": "直三棱柱建系证明线面垂直与求异面直线夹角",
+  "stem": "如图，在三棱柱 $ABC\\text{-}A_{1}B_{1}C_{1}$ 中，侧面 $BCC_{1}B_{1},ABB_{1}A_{1}$ 均为正方形，$AB=BC=1$，$\\angle ABC=90^{\\circ}$，点 $D$ 是棱 $A_{1}C_{1}$ 的中点。\n(1) 求证：$B_{1}D\\perp$ 平面 $AA_{1}C_{1}C$；\n(2) 求异面直线 $B_{1}D$ 与 $BC_{1}$ 所成角的大小。",
+  "options": [],
+  "steps": [
+    {
+      "title": "建系并证 B₁D 垂直侧面",
+      "tag": "证明 (1)",
+      "formula": "$\\overrightarrow{B_1D}=(\\tfrac{1}{2},\\tfrac{1}{2},0)\\perp\\overrightarrow{A_1C_1}=(-1,1,0),\\;\\overrightarrow{AA_1}=(0,0,1)$",
+      "summary": "以 $B$ 为原点建系，$B_1(0,0,1)$，$D(\\frac{1}{2},\\frac{1}{2},1)$；$\\overrightarrow{B_1D}$ 与侧面内两相交直线均垂直，故 $B_1D\\perp$ 平面 $AA_1C_1C$。"
+    },
+    {
+      "title": "平移 B₁D 与 BC₁ 共起点",
+      "tag": "平移共点",
+      "formula": "$\\overrightarrow{B_1D}=(\\tfrac{1}{2},\\tfrac{1}{2},0),\\;\\overrightarrow{BC_1}=(0,1,1)$",
+      "summary": "拖动滑块将上底线段 $B_1D$ 沿竖直棱向下平移至底面中线 $BM$，使两条异面直线在点 $B$ 处相交。"
+    },
+    {
+      "title": "向量夹角锁定 60°",
+      "tag": "结论 (2)",
+      "formula": "$\\cos\\theta=\\dfrac{|\\overrightarrow{B_1D}\\cdot\\overrightarrow{BC_1}|}{|\\overrightarrow{B_1D}||\\overrightarrow{BC_1}|}=\\dfrac{1/2}{(\\sqrt{2}/2)\\cdot\\sqrt{2}}=\\dfrac{1}{2}\\Rightarrow\\theta=\\dfrac{\\pi}{3}$",
+      "summary": "平移重合后 $\\angle MBC_1=60^\\circ$，即异面直线 $B_1D$ 与 $BC_1$ 所成角为 $\\frac{\\pi}{3}$。"
+    }
+  ],
+  "conclusion": "利用两正方形侧面确定 $BB_1\\perp$ 底面并以 $B$ 建系，向量点积与平移共点均确认异面直线所成角为 $\\frac{\\pi}{3}$（$60^\\circ$）。",
+  "answer": "(1) 证明略；(2) $\\dfrac{\\pi}{3}$（$60^\\circ$）。",
+  "spoilerHidden": true,
+  "updatedAt": "2026-12-24T07:31:37.358Z"
+}
