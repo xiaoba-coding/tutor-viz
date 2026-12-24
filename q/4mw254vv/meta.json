@@ -1,0 +1,37 @@
+{
+  "vizId": "viz-wsh-pyramid-cm",
+  "slug": "4mw254vv",
+  "subject": "math",
+  "engine": "three-3d",
+  "title": "四棱锥建系与线面角动点 M 定位",
+  "subtitle": "",
+  "hint": "单指旋转四棱锥 · 拖动滑块移动点 M",
+  "origin": "23-24 高三下·上海·阶段练习",
+  "topic": "空间向量求线面角与动点位置",
+  "stem": "如图，四棱锥 $P\\text{-}ABCD$ 的底面为正方形，$PA\\perp$ 底面 $ABCD$，$AB=AP=2$，$E,F$ 分别是线段 $PB,PD$ 的中点，$M$ 是线段 $PA$ 上的一点。\n(1) 证明：直线 $BD\\parallel$ 平面 $AEF$；\n(2) 若直线 $CM$ 与平面 $AEF$ 所成角的正弦值为 $\\dfrac{5\\sqrt{3}}{9}$，试确定点 $M$ 的位置。",
+  "options": [],
+  "steps": [
+    {
+      "title": "建系与中位线平行",
+      "tag": "证明 (1)",
+      "formula": "$A(0,0,0),\\, E(1,0,1),\\, F(0,1,1) \\Rightarrow \\overrightarrow{BD}=2\\overrightarrow{EF}$",
+      "summary": "以 $A$ 为原点建系，$EF$ 为 $\\triangle PBD$ 中位线且 $BD\\not\\subset$ 平面 $AEF$，故 $BD\\parallel$ 平面 $AEF$。"
+    },
+    {
+      "title": "法向量与动点表达",
+      "tag": "设 M(0,0,t)",
+      "formula": "$\\vec{n}=(1,1,-1),\\; \\overrightarrow{CM}=(-2,-2,t)$",
+      "summary": "拖动下方滑块沿棱 $PA$ 移动点 $M$，观察直线 $CM$ 与平面 $AEF$ 法向量 $\\vec{n}$ 夹角变化。"
+    },
+    {
+      "title": "锁定中点临界位置",
+      "tag": "t = 1 唯一解",
+      "formula": "$\\sin\\theta=\\dfrac{t+4}{\\sqrt{3(8+t^2)}}=\\dfrac{5\\sqrt{3}}{9} \\Rightarrow t=1$",
+      "summary": "解方程 $2t^2-9t+7=0$ 得 $t=1$ 或 $t=3.5$（舍），故 $M$ 恰为棱 $PA$ 中点。"
+    }
+  ],
+  "conclusion": "设 $M(0,0,t)\\,(0\\le t\\le 2)$，利用 $\\sin\\theta=|\\cos\\langle\\overrightarrow{CM},\\vec{n}\\rangle|$ 建方程得唯一解 $t=1$。",
+  "answer": "(1) 证明略；(2) 点 $M$ 为线段 $PA$ 的中点（$AM=1$）。",
+  "spoilerHidden": true,
+  "updatedAt": "2026-12-24T06:26:01.576Z"
+}

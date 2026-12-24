@@ -1,0 +1,54 @@
+{
+  "vizId": "viz-zzh-piecewise-fa",
+  "slug": "5bcefv5g",
+  "subject": "math",
+  "engine": "svg-2d",
+  "title": "分段函数图像与 f(a)=10 分类求根",
+  "subtitle": "",
+  "hint": "拖动扫描线 y=k 观察左右两支交点",
+  "origin": "23-24 高一上·福建三明·期末",
+  "topic": "分段函数求值与分类讨论验根",
+  "stem": "函数 $f(x)=\\begin{cases} x^{2}+1, & x\\leqslant 0, \\\\ 2x, & x>0, \\end{cases}$ 若 $f(a)=10$，则实数 $a$ 的取值是（　　）",
+  "options": [
+    {
+      "label": "A",
+      "text": "$3$"
+    },
+    {
+      "label": "B",
+      "text": "$-3$"
+    },
+    {
+      "label": "C",
+      "text": "$3$ 或 $-3$"
+    },
+    {
+      "label": "D",
+      "text": "$5$ 或 $-3$"
+    }
+  ],
+  "steps": [
+    {
+      "title": "分界点与单支区间",
+      "tag": "0 < k < 1",
+      "formula": "$x\\le 0 \\Rightarrow y=x^2+1\\ge 1$；$x>0 \\Rightarrow y=2x>0$",
+      "summary": "当 $0<k<1$ 时，水平线仅与右支射线相交；左支最低点在实心点 $(0,1)$。"
+    },
+    {
+      "title": "双支相交与增根排错",
+      "tag": "验定义域边界",
+      "formula": "$x^2+1=k \\,(x\\le 0) \\Rightarrow x=-\\sqrt{k-1}$，$+\\sqrt{k-1}$ 须舍去",
+      "summary": "虚线展示抛物线在 $x>0$ 侧的无效延伸，直观说明为何由 $a^2+1=10$ 得出的 $a=3$ 必须舍去。"
+    },
+    {
+      "title": "锁定 y = 10 全部实根",
+      "tag": "a = -3 或 5",
+      "formula": "左支 $a^2+1=10\\,(a\\le 0)\\Rightarrow a=-3$；右支 $2a=10\\,(a>0)\\Rightarrow a=5$",
+      "summary": "水平线 $y=10$ 与两段有效图像交于 $(-3,10)$ 与 $(5,10)$，故 $a=-3$ 或 $5$。"
+    }
+  ],
+  "conclusion": "分段函数已知函数值反求自变量，必须按段分类列方程并逐一检验解是否落在该段定义域内。",
+  "answer": "D（$5$ 或 $-3$）",
+  "spoilerHidden": true,
+  "updatedAt": "2026-12-24T06:26:01.579Z"
+}
